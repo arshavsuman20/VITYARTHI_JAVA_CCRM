@@ -37,7 +37,11 @@ A comprehensive Java console application for managing campus courses, students, 
 5. Run: `java -ea -cp bin edu.ccrm.CCRMMain`
 
 ## Screenshots
-*(You'll add these after taking screenshots)*
+1. Menu Page
+2. Manage students
+3. Manage Courses
+4. Manage Enrollments
+5. Generate Reports
 
 ## Technologies Used
 - Java SE 17
