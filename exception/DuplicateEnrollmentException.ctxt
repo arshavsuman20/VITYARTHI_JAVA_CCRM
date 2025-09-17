@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=DuplicateEnrollmentException
+comment1.params=message
+comment1.target=DuplicateEnrollmentException(java.lang.String)
+comment2.params=message\ cause
+comment2.target=DuplicateEnrollmentException(java.lang.String,\ java.lang.Throwable)
+numComments=3

@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Instructor
+comment1.params=id\ fullName\ email\ department
+comment1.target=Instructor(java.lang.String,\ java.lang.String,\ java.lang.String,\ Department)
+comment2.params=
+comment2.target=Department\ getDepartment()
+comment3.params=department
+comment3.target=void\ setDepartment(Department)
+comment4.params=
+comment4.target=java.util.List\ getAssignedCourses()
+comment5.params=course
+comment5.target=void\ assignCourse(Course)
+comment6.params=course
+comment6.target=void\ removeCourse(Course)
+comment7.params=
+comment7.target=java.lang.String\ getRole()
+comment8.params=
+comment8.target=java.lang.String\ toString()
+numComments=9

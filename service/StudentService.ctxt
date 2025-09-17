@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=StudentService
+comment1.params=student
+comment1.target=void\ addStudent(edu.ccrm.domain.Student)
+comment10.params=studentId
+comment10.target=java.lang.String\ generateTranscript(java.lang.String)
+comment11.params=studentId
+comment11.target=double\ calculateGPA(java.lang.String)
+comment2.params=id
+comment2.target=java.util.Optional\ getStudentById(java.lang.String)
+comment3.params=regNo
+comment3.target=java.util.Optional\ getStudentByRegNo(java.lang.String)
+comment4.params=
+comment4.target=java.util.List\ getAllStudents()
+comment5.params=student
+comment5.target=void\ updateStudent(edu.ccrm.domain.Student)
+comment6.params=studentId
+comment6.target=void\ deactivateStudent(java.lang.String)
+comment7.params=studentId\ courseCode
+comment7.target=void\ enrollStudentInCourse(java.lang.String,\ java.lang.String)
+comment8.params=studentId\ courseCode
+comment8.target=void\ unenrollStudentFromCourse(java.lang.String,\ java.lang.String)
+comment9.params=studentId\ courseCode\ gradeSymbol
+comment9.target=void\ recordGrade(java.lang.String,\ java.lang.String,\ java.lang.String)
+numComments=12

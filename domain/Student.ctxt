@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=Student
+comment1.params=id\ regNo\ fullName\ email
+comment1.target=Student(java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String)
+comment10.params=
+comment10.target=java.lang.String\ toString()
+comment2.params=
+comment2.target=java.lang.String\ getRegNo()
+comment3.params=regNo
+comment3.target=void\ setRegNo(java.lang.String)
+comment4.params=
+comment4.target=Student.StudentStatus\ getStatus()
+comment5.params=status
+comment5.target=void\ setStatus(Student.StudentStatus)
+comment6.params=
+comment6.target=java.util.List\ getEnrolledCourses()
+comment7.params=course
+comment7.target=void\ enrollInCourse(Course)
+comment8.params=course
+comment8.target=void\ unenrollFromCourse(Course)
+comment9.params=
+comment9.target=java.lang.String\ getRole()
+numComments=11
