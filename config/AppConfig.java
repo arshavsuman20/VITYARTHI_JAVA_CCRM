@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 package edu.ccrm.config;
+=======
+package config;
+>>>>>>> 9d571e3 (Updated project structure, fixed packages, working version)
 
 import java.nio.file.Path;
 import java.nio.file.Paths;

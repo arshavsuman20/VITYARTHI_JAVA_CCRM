@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 package edu.ccrm.io;
+=======
+package io;
+>>>>>>> 9d571e3 (Updated project structure, fixed packages, working version)
 
 import java.io.IOException;
 import java.nio.file.*;

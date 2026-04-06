@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 package edu.ccrm.domain;
+=======
+package domain;
+>>>>>>> 9d571e3 (Updated project structure, fixed packages, working version)
 
 public enum Department {
     COMPUTER_SCIENCE("CS", "Computer Science"),
