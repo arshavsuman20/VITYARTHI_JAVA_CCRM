@@ -74,23 +74,23 @@ java CCRMMain
 
 ### Menu Page
 
-![Menu](screenshots/Menu Page.png)
+![Menu](screenshots/menu.png)
 
 ### Manage Students
 
-![Students](screenshots/Manage Students.png)
+![Students](screenshots/students.png)
 
 ### Manage Courses
 
-![Courses](screenshots/Manage Courses.png)
+![Courses](screenshots/courses.png)
 
 ### Manage Enrollments
 
-![Enrollments](screenshots/Manage Enrollments.png)
+![Enrollments](screenshots/enrollments.png)
 
 ### Generate Reports
 
-![Reports](screenshots/Generate Reports.png)
+![Reports](screenshots/reports.png)
 
 ---
 
@@ -116,7 +116,7 @@ These ensure robustness and prevent invalid operations.
 
 ## Author
 
-**Java Team**
+**Java Team D11+D12**
 
 ---
 
