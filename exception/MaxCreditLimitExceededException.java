@@ -1,8 +1,5 @@
-<<<<<<< HEAD
-package edu.ccrm.exception;
-=======
+
 package exception;
->>>>>>> 9d571e3 (Updated project structure, fixed packages, working version)
 
 public class MaxCreditLimitExceededException extends Exception {
     private final int currentCredits;

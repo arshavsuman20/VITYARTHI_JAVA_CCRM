@@ -1,17 +1,9 @@
-<<<<<<< HEAD
-package edu.ccrm.io;
 
-import edu.ccrm.domain.*;
-import edu.ccrm.service.CourseService;
-import edu.ccrm.service.StudentService;
-=======
 package io;
 
 import domain.*;
 import service.CourseService;
 import service.StudentService;
->>>>>>> 9d571e3 (Updated project structure, fixed packages, working version)
-
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;

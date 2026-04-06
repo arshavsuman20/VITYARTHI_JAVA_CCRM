@@ -1,17 +1,4 @@
-<<<<<<< HEAD
-package edu.ccrm.cli;
 
-import edu.ccrm.config.AppConfig;
-import edu.ccrm.domain.*;
-import edu.ccrm.exception.DuplicateEnrollmentException;
-import edu.ccrm.exception.MaxCreditLimitExceededException;
-import edu.ccrm.io.BackupService;
-import edu.ccrm.io.ImportExportService;
-import edu.ccrm.service.CourseService;
-import edu.ccrm.service.CourseServiceImpl;
-import edu.ccrm.service.StudentService;
-import edu.ccrm.service.StudentServiceImpl;
-=======
 package cli;
 
 import config.AppConfig;
@@ -24,7 +11,6 @@ import service.CourseService;
 import service.CourseServiceImpl;
 import service.StudentService;
 import service.StudentServiceImpl;
->>>>>>> 9d571e3 (Updated project structure, fixed packages, working version)
 
 import java.io.IOException;
 import java.nio.file.Path;

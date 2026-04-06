@@ -1,51 +1,131 @@
 # Campus Course & Records Manager (CCRM)
 
-A comprehensive Java console application for managing campus courses, students, enrollments, and grades.
+A **Java console-based application** designed to manage campus courses, students, enrollments, and academic records efficiently.
+
+---
 
 ## Features
-- Student Management (add, update, deactivate)
-- Course Management with search and filtering
-- Enrollment system with credit limits
-- Grade recording and GPA calculation
-- CSV import/export functionality
-- Backup system with NIO.2
-- Comprehensive exception handling
 
-## Java Evolution Timeline
-- 1996: Java 1.0 released
-- 2004: Java 5 (Generics, Enums, Annotations)
-- 2014: Java 8 (Lambdas, Stream API, Date/Time API)
-- 2021: Java 17 (LTS current version)
+* Student Management (Add, Update, Deactivate)
+* Course Management with search and filtering
+* Enrollment System with credit limits
+* Grade Recording and GPA Calculation
+* CSV Import/Export functionality
+* Backup system using Java NIO.2
+* Custom Exception Handling
 
-## Java Platform Comparison
-| Platform | Purpose | Target Environment |
-|----------|---------|-------------------|
-| Java SE | Standard Edition | Desktop, server applications |
-| Java EE | Enterprise Edition | Large-scale distributed systems |
-| Java ME | Micro Edition | Embedded, mobile devices |
+---
 
-## Java Architecture
-- **JDK**: Development Kit (compiler, tools)
-- **JRE**: Runtime Environment (libraries, JVM)
-- **JVM**: Virtual Machine (executes bytecode)
+## Project Structure
 
-## Installation & Setup
-1. Install JDK 17+ from [Oracle](https://www.oracle.com/java/technologies/downloads/)
-2. Verify installation: `java -version`
-3. Clone this repository
-4. Compile: `javac -d bin src/edu/ccrm/**/*.java src/edu/ccrm/*.java`
-5. Run: `java -ea -cp bin edu.ccrm.CCRMMain`
+```
+├── cli/              # User interaction (CLI layer)
+├── config/           # Configuration classes
+├── domain/           # Core entities (Student, Course, etc.)
+├── exception/        # Custom exceptions
+├── io/               # File handling (CSV, Backup)
+├── service/          # Business logic layer
+├── screenshots/      # Application screenshots
+├── CCRMMain.java     # Entry point
+└── README.md
+```
 
-## Screenshots
-1. Menu Page
-2. Manage students
-3. Manage Courses
-4. Manage Enrollments
-5. Generate Reports
+---
+
+## Architecture
+
+This project follows a **layered architecture**:
+
+* **CLI Layer** → Handles user interaction
+* **Service Layer** → Contains business logic
+* **Domain Layer** → Represents core entities
+* **IO Layer** → Manages file operations
+* **Exception Layer** → Handles application errors
+
+---
 
 ## Technologies Used
-- Java SE 17
-- NIO.2 for file operations
-- Stream API for data processing
-- Date/Time API for timestamps
-- OOP principles with design patterns
+
+* Java SE 17
+* OOP Principles
+* Java NIO.2 (File Handling)
+* Stream API
+* CSV-based data storage
+
+---
+
+## How to Run
+
+### 1. Compile the project
+
+```
+javac *.java cli/*.java service/*.java domain/*.java exception/*.java config/*.java io/*.java
+```
+
+### 2. Run the application
+
+```
+java CCRMMain
+```
+
+---
+
+## Screenshots
+
+### Menu Page
+
+![Menu](screenshots/Menu Page.png)
+
+### Manage Students
+
+![Students](screenshots/Manage Students.png)
+
+### Manage Courses
+
+![Courses](screenshots/Manage Courses.png)
+
+### Manage Enrollments
+
+![Enrollments](screenshots/Manage Enrollments.png)
+
+### Generate Reports
+
+![Reports](screenshots/Generate Reports.png)
+
+---
+
+## Exception Handling
+
+Custom exceptions implemented:
+
+* `DuplicateEnrollmentException`
+* `MaxCreditLimitExceededException`
+
+These ensure robustness and prevent invalid operations.
+
+---
+
+## Future Enhancements
+
+* GUI integration using Java Swing / JavaFX
+* Database integration (MySQL / SQLite)
+* Web-based version using Spring Boot
+* Role-based authentication system
+
+---
+
+## Author
+
+**Java Team**
+
+---
+
+## Notes
+
+This project was developed as part of an academic submission and demonstrates:
+
+* Strong OOP design
+* Clean architecture
+* Practical problem-solving
+
+---

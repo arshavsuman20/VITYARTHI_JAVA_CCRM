@@ -1,16 +1,9 @@
-<<<<<<< HEAD
-package edu.ccrm.service;
 
-import edu.ccrm.domain.*;
-import edu.ccrm.exception.DuplicateEnrollmentException;
-import edu.ccrm.exception.MaxCreditLimitExceededException;
-=======
 package service;
 
 import domain.*;
 import exception.DuplicateEnrollmentException;
 import exception.MaxCreditLimitExceededException;
->>>>>>> 9d571e3 (Updated project structure, fixed packages, working version)
 
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;

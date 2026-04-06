@@ -1,8 +1,5 @@
-<<<<<<< HEAD
-package edu.ccrm.domain;
-=======
+
 package domain;
->>>>>>> 9d571e3 (Updated project structure, fixed packages, working version)
 
 import java.time.LocalDate;
 import java.util.Objects;
